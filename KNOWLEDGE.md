@@ -1,5 +1,12 @@
 # Knowledge — erreurs et apprentissages
 
+### 2026-11-12 — Libellés accessibles et dialogues des tests
+
+- Erreur : sélectionner exactement « Image (facultative) » alors que le texte d’aide placé dans le label appartient aussi au nom accessible.
+- Conséquence : délai d’attente du test de téléversement.
+- Correction : sélectionner le libellé avec correspondance partielle après lecture du snapshot.
+- Prévention : vérifier le nom accessible réel et traiter séparément les dialogues natifs avant de reprendre un long parcours automatisé.
+
 Mémoire du projet créée le 16 octobre 2026. Lire ce fichier avant toute intervention et l'enrichir après une erreur réelle. Cette mémoire persiste dans les fichiers du projet ; elle ne suppose pas de mémoire automatique entre les conversations.
 
 ## Règles de tenue

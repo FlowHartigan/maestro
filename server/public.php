@@ -14,6 +14,10 @@ try {
     $name = basename(parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH));
     $page = in_array($name, ['menu.html', 'contact.html', 'casa.html'], true) ? $name : 'index.html';
     $html = file_get_contents(__DIR__ . '/templates/' . $page);
+    if ($page === 'index.html' || $page === 'casa.html') {
+        $venue = $page === 'casa.html' ? 'casa' : 'pizza';
+        $html = str_replace('<div data-news-slot="' . $venue . '"></div>', newsHTML(venueNews($venue)), $html);
+    }
     foreach (['pizza', 'casa'] as $venue) {
         $slot = '<div data-hours-slot="' . $venue . '"></div>';
         if (str_contains($html, $slot)) $html = str_replace($slot, hoursHTML(openingHours($venue)['days']), $html);

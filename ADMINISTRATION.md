@@ -1,5 +1,13 @@
 # Administration des pizzas
 
+## Actualité — 12 novembre 2026
+
+Pour enregistrer le même contenu sur les deux accueils, cocher « Appliquer aux deux sites » avant d’enregistrer. L’enregistrement remplace l’actualité de l’autre établissement et lui applique la même visibilité. La case revient décochée après l’enregistrement.
+
+Choisir l’établissement puis Actualité. Renseigner le titre et un texte ou une image pour activer la section. Image facultative JPG/PNG/WebP, 6 Mo et 24 mégapixels maximum, réencodée en WebP jusqu’à 1 600 px. Sa description est obligatoire. Le lien HTTP/HTTPS et son libellé sont facultatifs et se renseignent ensemble. Enregistrer applique le contenu et la visibilité pour tous les visiteurs. Désactiver conserve les champs et l’image. Annuler restaure le dernier enregistrement. Un conflit nécessite un rechargement explicite.
+
+Avant publication, appliquer server/migrations/004-news.sql avec le compte de migration. Elle crée deux actualités désactivées et peut être rejouée sans écraser le contenu. Nouvelle installation incluse dans schema.sql. Déployer ensuite dist/ et .build/server/ selon la procédure existante. Les médias utilisent les uploads persistants. L’implémentation du 12 novembre a été vérifiée dans un environnement isolé ; migration réelle et publication restent à effectuer.
+
 Adresse VPS : https://dms-app.fr/maestro/administration/
 
 À la première visite, renseigner le code privé livré séparément, choisir un identifiant (3 à 50 lettres/chiffres/points/tirets) et un mot de passe (12 à 72 caractères). Le code devient inutilisable après création du compte. Aucun compte de test n'est importé en production.

@@ -1,5 +1,11 @@
 # Architecture de Pizza Maestro
 
+## Actualité par établissement — 12 novembre 2026
+
+L’option « Appliquer aux deux sites » copie le contenu, l’image et la visibilité vers les deux établissements dans une seule transaction. Le serveur vérifie les deux versions pour éviter d’écraser une modification concurrente. Les enregistrements suivants restent propres à l’établissement sélectionné, sauf si la case est cochée de nouveau.
+
+Option A validée par Florian dans l’issue GitHub #1 : image à gauche et texte à droite, empilés sur mobile, sous le hero des accueils Pizza et Casa. Une actualité par établissement, gérée dans la rubrique Actualité avec titre, texte, image et lien facultatifs selon validation. La désactivation conserve les contenus. Stockage MySQL dans venue_news, migration additive 004, rendu PHP sans rebuild, sessions/CSRF et contrôle de version. Les deux actualités sont initialement désactivées. Implémentation locale vérifiée sur environnement isolé ; publication sur le site de test restant à effectuer.
+
 Décisions validées le 16 octobre 2026. Ce document décrit la cible à construire, pas des fonctionnalités déjà implémentées.
 
 ## Objectif et contraintes
