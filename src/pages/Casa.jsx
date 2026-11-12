@@ -24,6 +24,7 @@ export default function Casa({ dynamic = false }) {
       </div>
     </section>
 
+    {dynamic && <div data-news-slot="casa" />}
     <section className="casa-menu-section container" id="menu-du-jour" aria-labelledby="menu-title">
       <div className="casa-menu-intro">
         <span className="casa-script">Buon appetito</span>

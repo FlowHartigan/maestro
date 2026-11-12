@@ -89,3 +89,4 @@ function allPizzas(bool $publishedOnly = false): array {
 require_once __DIR__ . '/hours.php';
 
 require_once __DIR__ . '/daily-menu.php';
+require_once __DIR__ . '/news.php';

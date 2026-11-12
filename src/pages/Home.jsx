@@ -12,6 +12,7 @@ export default function Home({ dynamic = false }) {
 <a className="button outline" href="menu.html">Découvrez nos pizzas</a>
 </div>
 </section>
+{dynamic && <div data-news-slot="pizza" />}
 <section className="section intro container">
 <h2>La passion de la pizza,<br />tout simplement.</h2>
 <p className="lead">Une pâte croustillante, des recettes italiennes et des ingrédients choisis avec soin. Bienvenue chez Pizza Maestro.</p>

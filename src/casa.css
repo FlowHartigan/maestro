@@ -31,3 +31,4 @@ html:has(.casa-theme){color-scheme:light}
 .casa-header.maestro-header .casa-wordmark span:first-child{font-size:32px}.casa-header.maestro-header .casa-wordmark span:last-child{font-size:24px}
 @media(max-width:800px){.casa-header.maestro-header{padding:16px 22px;gap:13px 18px}.casa-header.maestro-header nav{width:auto;order:initial}.casa-header.maestro-header .header-links{width:100%}.casa-header.maestro-header>.casa-button{margin:0;font-size:14px;padding:11px 18px}}
 @media(max-width:380px){.casa-header.maestro-header{padding-inline:16px}.casa-header.maestro-header>.casa-button{font-size:13px;padding-inline:16px}}
+.casa-theme .news-link{background:var(--casa-red);border-color:var(--casa-red);color:#fff}.casa-theme .news-link:hover{background:var(--casa-olive);border-color:var(--casa-olive);color:#fff}

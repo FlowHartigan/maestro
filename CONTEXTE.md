@@ -1,5 +1,9 @@
 # Point de reprise — Maestro
 
+## Reprise du 12 novembre 2026 — actualités
+
+Issue https://github.com/FlowHartigan/maestro/issues/1 créée et relue. Florian a validé l’option A, image à gauche / texte à droite, empilés sur mobile. Implémentation sur v2 : rubrique Actualité pour chaque établissement, activation indépendante, contenu conservé quand masqué, image/texte/lien, rendu sous chaque hero. Migration 004 à appliquer avant déploiement. Code et build locaux seulement, aucune migration sur maestro_test ni publication du site à ce stade. Tests typecheck/build, huit tests Node, syntaxe et rendu PHP 8.4, API sur base MySQL 5.7 isolée et contrôles navigateur responsive exécutés. Voir ADMINISTRATION.md.
+
 Mis à jour le 16 octobre 2026. Lire ce fichier en premier dans un nouveau chat, puis AGENTS.md, ARCHITECTURE.md, KNOWLEDGE.md, ADMINISTRATION.md et VPS.md. Les dernières décisions datées remplacent les descriptions historiques devenues obsolètes.
 
 ## Projet et version

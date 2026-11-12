@@ -8,6 +8,20 @@ const root = resolve(import.meta.dirname, '..');
 const dist = resolve(root, 'dist');
 const read = file => readFile(resolve(dist, file), 'utf8');
 
+test('news slots follow the heroes only on venue landing pages', async () => {
+  for (const [page, venue, next] of [['index.html', 'pizza', 'section intro'], ['casa.html', 'casa', 'casa-menu-section']]) {
+    const html = await readFile(resolve(root, '.build/server/templates', page), 'utf8');
+    const slot = `<div data-news-slot="${venue}"></div>`;
+    assert.equal(html.split(slot).length, 2);
+    assert.ok(html.indexOf(slot) < html.indexOf(next));
+    assert.match(html, new RegExp(`</section>\\s*${slot}`));
+    assert.doesNotMatch(await read(page), /data-news-slot|news-section/);
+  }
+  for (const page of ['menu.html', 'contact.html']) {
+    assert.doesNotMatch(await readFile(resolve(root, '.build/server/templates', page), 'utf8'), /data-news-slot/);
+  }
+});
+
 test('all four routes are complete HTML with no client JavaScript', async () => {
   for (const page of ['index.html', 'menu.html', 'contact.html', 'casa.html']) {
     const html = await read(page);
